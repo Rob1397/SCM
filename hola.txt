@@ -1,1 +1,2 @@
-Cédula: 6778529, Nombre: Roberto ,Apellido: Ayala Espinola
+Cédula: 6778529, Nombre: Roberto, Apellido: Ayala Espinola
+Cédula: 5811246, Nombre: Gabriel Nicolas, Apellido: Gayoso Ramirez 
